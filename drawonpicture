@@ -1,0 +1,31 @@
+import cv2
+
+image1 = cv2.imread("Zoo.jpg")
+windowname = "zooimage"
+font = cv2.FONT_HERSHEY_SIMPLEX
+origin = (200,200)
+
+fontscale = 1
+color = (255,0,0)
+thickness = 20
+image1 = cv2.putText(image1,"rhino",origin,font,fontscale,thickness,cv2.LINE_4)
+image1 = cv2.putText(image1,"people",(400,400),font,fontscale,thickness,cv2.LINE_4)
+image1 = cv2.putText(image1,"big rhino",(600,200),font,fontscale,thickness,cv2.LINE_4)
+image1 = cv2.putText(image1,"deer",(900,150),font,fontscale,thickness,cv2.LINE_4)
+image1 = cv2.putText(image1,"ostrich",(150,150),font,fontscale,thickness,cv2.LINE_4)
+
+
+cv2.imshow(windowname,image1)
+
+
+
+
+
+
+
+
+
+
+
+
+cv2.waitKey(0)
